@@ -1,0 +1,17 @@
+# Configurações do Supabase
+SUPABASE_URL=https://seu-projeto.supabase.co
+SUPABASE_ANON_KEY=sua-chave-anonima-aqui
+SUPABASE_SERVICE_ROLE_KEY=sua-chave-service-role-aqui
+
+# Configurações do Banco de Dados
+DATABASE_URL=postgresql://postgres:[SENHA]@db.[PROJETO].supabase.co:5432/postgres
+
+# Configurações da Aplicação
+NODE_ENV=development
+PORT=3001
+
+# JWT Secret (para autenticação)
+JWT_SECRET=seu-jwt-secret-super-seguro-aqui
+
+# Configurações de CORS (se necessário)
+CORS_ORIGIN=http://localhost:3000
