@@ -163,3 +163,5 @@ CORS_ORIGIN=http://localhost:3000
 - [ ] Adicionar logs estruturados
 - [ ] Implementar testes automatizados
 - [ ] Adicionar documentação Swagger
+
+
